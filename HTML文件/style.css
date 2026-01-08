@@ -1,0 +1,13 @@
+/* simplified – unchanged core styles */
+body { margin:0; background:#050505; color:#e6edf3; font-family:Inter, sans-serif; }
+.glass { background:rgba(20,20,20,.6); border:1px solid rgba(255,255,255,.08); border-radius:16px; }
+.top { display:flex; justify-content:space-between; padding:20px 40px; }
+nav a { color:#8b949e; margin-left:20px; text-decoration:none; }
+nav a.active { color:#4fd1c5; }
+.hero { text-align:center; padding:60px 20px; }
+.breath-circle { width:120px; height:120px; border-radius:50%; border:3px solid #4fd1c5; }
+.inhale { transform:scale(1.8); transition:4s; }
+.hold { transform:scale(1.8); }
+.exhale { transform:scale(1); transition:8s; }
+.primary-btn { background:#4fd1c5; border:none; padding:12px 24px; border-radius:8px; }
+.full-width { width:100%; }

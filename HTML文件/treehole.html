@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tree Hole | BREATH</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+</head>
+<body>
+
+<header class="top glass-panel">
+  <h1>Tree Hole</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="science.html">Science</a>
+    <a href="treehole.html" class="active">Tree Hole</a>
+    <a href="data.html">Insights</a>
+  </nav>
+</header>
+
+<section class="content">
+  <div class="card glass input-area">
+    <h3>Journaling (CBT)</h3>
+
+    <div class="mood-selector">
+      <p class="label">Current State:</p>
+      <div class="mood-options">
+        <button class="mood-btn" data-mood="calm" data-val="4">😌 Calm</button>
+        <button class="mood-btn" data-mood="neutral" data-val="3">😐 Okay</button>
+        <button class="mood-btn" data-mood="anxious" data-val="2">😰 Anxious</button>
+        <button class="mood-btn" data-mood="craving" data-val="1">🔥 Craving</button>
+      </div>
+    </div>
+
+    <textarea id="thought" placeholder="Deconstruct your trigger here..."></textarea>
+    <button onclick="saveThought()" class="primary-btn full-width">
+      Secure Release
+    </button>
+  </div>
+</section>
+
+</body>
+</html>

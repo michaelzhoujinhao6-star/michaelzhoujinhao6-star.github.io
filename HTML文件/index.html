@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>BREATH | Neuro-Autonomy Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+</head>
+<body>
+
+<header class="top glass-panel">
+  <h1>BREATH</h1>
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="science.html">Science</a>
+    <a href="treehole.html">Tree Hole</a>
+    <a href="data.html">Insights</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="breath-engine">
+    <div class="circle-container">
+      <div id="breath-circle" class="breath-circle"></div>
+      <div class="instruction" id="breath-text">Ready?</div>
+    </div>
+    <button onclick="startBreathing()" id="breath-btn" class="primary-btn">
+      Start 4-7-8 Cycle
+    </button>
+  </div>
+
+  <div class="hero-text">
+    <h2>Regulate dopamine. Reclaim control.</h2>
+    <p class="sub">Clinical-grade stress regulation before nicotine takes over.</p>
+  </div>
+
+  <div class="action-area">
+    <button onclick="addFlame()" class="flame-btn">I resisted today 🔥</button>
+    <p class="metric">Flame Score: <span id="flame">0</span></p>
+  </div>
+</section>
+
+<section class="grid">
+  <div class="card glass">
+    <h3>📉 Dopamine Regulation</h3>
+    <p>Using 4-7-8 rhythm to activate the parasympathetic nervous system.</p>
+  </div>
+  <div class="card glass">
+    <h3>🔒 Zero-Knowledge</h3>
+    <p>Local-first architecture. Your data never leaves your device.</p>
+  </div>
+  <div class="card glass">
+    <h3>🧠 CBT Integration</h3>
+    <p>Journaling tools designed to interrupt the craving loop.</p>
+  </div>
+</section>
+
+<footer>
+  <p>BREATH Digital Therapeutics · MVP v2.0</p>
+</footer>
+
+</body>
+</html>

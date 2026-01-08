@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Insights | BREATH</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+
+<header class="top glass-panel">
+  <h1>Insights</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="science.html">Science</a>
+    <a href="treehole.html">Tree Hole</a>
+    <a href="data.html" class="active">Insights</a>
+  </nav>
+</header>
+
+<section class="content">
+  <div class="stats-grid">
+    <div class="card glass">
+      <h3>Self-Control</h3>
+      <p class="metric-big"><span id="flame">0</span> 🔥</p>
+      <small>Craving Interventions</small>
+    </div>
+    <div class="card glass">
+      <h3>Wallet Saved</h3>
+      <p class="metric-big">$<span id="savings">0.00</span></p>
+      <small>Est. based on avg. pack</small>
+    </div>
+  </div>
+
+  <div class="card glass chart-container">
+    <h3>Emotional Trend (Last 7 Entries)</h3>
+    <canvas id="moodChart"></canvas>
+  </div>
+
+  <div class="data-actions">
+    <button onclick="exportData()" class="secondary-btn">
+      ⬇ Download My Health Data (.json)
+    </button>
+  </div>
+</section>
+
+<footer>
+  <p>Data visualization runs locally. No cloud analysis.</p>
+</footer>
+
+</body>
+</html>
